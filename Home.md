@@ -20,7 +20,7 @@ The team repo
 [User acceptance tests](https://github.com/shuiyenn/Group-38/blob/main/User%20Acceptance%20Tests(1).xlsx)
 # Personal template
 [Personal template](https://github.com/shuiyenn/Group-38/blob/main/Welcome%20file.html)
-[Personal template](https://github.com/shuiyenn/Group-38/blob/main/work.html)
+[Personal template](<a href="https://sm.ms/image/L2ykG7XFYtWjmSi" target="_blank"><img src="https://i.loli.net/2021/11/10/L2ykG7XFYtWjmSi.png" ></a>)
 # risk_register
 [risk_register](https://github.com/shuiyenn/Group-38/blob/main/risk_register%2007.docx)
 # Stakeholder register
