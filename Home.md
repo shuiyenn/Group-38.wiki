@@ -23,3 +23,6 @@ The team repo
 [Personal template](https://github.com/shuiyenn/Group-38/blob/main/work.html)
 # risk_register
 [risk_register](https://github.com/shuiyenn/Group-38/blob/main/risk_register%2007.docx)
+# Stakeholder register
+[Stakeholder register](https://github.com/shuiyenn/Group-38/blob/main/Welcome%20file.html)
+[Stakeholder register](https://github.com/shuiyenn/Group-38/blob/main/work.html)
