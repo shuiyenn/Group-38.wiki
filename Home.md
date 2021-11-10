@@ -28,6 +28,6 @@ The team repo
 # Resource requirement list
 [Resource requirement list](https://github.com/shuiyenn/Group-38/blob/main/work.html)
 # Timups
-[Timups](https://github.com/shuiyenn/intergrate.git)
+[Timups](https://shuiyenn.github.io/intergrate/)
 # Github board
 [Github board](https://github.com/shuiyenn/Group-38/projects/1)
