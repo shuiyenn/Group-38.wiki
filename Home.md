@@ -1,9 +1,9 @@
 # Introduction
 This is our agile project. The four members of our group helped and learned from each other and finished the project together.
-1.Hangni Chi
-2.Feiyue Yue
-3.Yi Li
-4.Yizhan Lu
+ 1.Hangni Chi
+ 2.Feiyue Yue
+ 3.Yi Li
+ 4.Yizhan Lu
 All uploads are on the master branch,it includes the following:
 *  Gant chart -The Gant chart was uploaded as an excel file because it contains excel formulas therefore could not be written in a text file.
 *  Webpages
