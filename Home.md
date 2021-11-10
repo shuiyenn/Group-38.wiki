@@ -25,4 +25,5 @@ The team repo
 [risk_register](https://github.com/shuiyenn/Group-38/blob/main/risk_register%2007.docx)
 # Stakeholder register
 [Stakeholder register](https://github.com/shuiyenn/Group-38/blob/main/Welcome%20file.html)
-[Stakeholder register](https://github.com/shuiyenn/Group-38/blob/main/work.html)
+# Resource requirement list
+[Resource requirement list](https://github.com/shuiyenn/Group-38/blob/main/work.html)
