@@ -27,3 +27,5 @@ The team repo
 [Stakeholder register](https://github.com/shuiyenn/Group-38/blob/main/Welcome%20file.html)
 # Resource requirement list
 [Resource requirement list](https://github.com/shuiyenn/Group-38/blob/main/work.html)
+# Timups
+[Timups](https://github.com/shuiyenn/intergrate.git)
