@@ -13,9 +13,12 @@ The team repo
 # Agile gantt chart 
 [agile gantt chart](https://github.com/shuiyenn/Group-38/blob/main/Agile%20Gantt%20chart.pdf)
 # Meeting report
-[Meeting report](https://github.com/shuiyenn/Group-38/blob/main/Group%2038%20Reflection%201.docx)
-[Meeting report](https://github.com/shuiyenn/Group-38/blob/main/Group%2038%20Reflection%202.docx)
-[Meeting report](https://github.com/shuiyenn/Group-38/blob/main/Group%2038%20Reflection%203.docx)
+[Meeting report1](https://github.com/shuiyenn/Group-38/blob/main/Group%2038%20Reflection%201.docx)
+[Meeting report2](https://github.com/shuiyenn/Group-38/blob/main/Group%2038%20Reflection%202.docx)
+[Meeting report3](https://github.com/shuiyenn/Group-38/blob/main/Group%2038%20Reflection%203.docx)
+[Meeting report2](https://github.com/shuiyenn/Group-38/blob/main/Group%20Meeting2.docx)
+[Meeting report1](https://github.com/shuiyenn/Group-38/blob/main/Group%20Meeting1.docx)
+[Meeting report3](https://github.com/shuiyenn/Group-38/blob/main/Group%20Meeting3.docx)
 # User acceptance tests
 [User acceptance tests](https://github.com/shuiyenn/Group-38/blob/main/User%20Acceptance%20Tests(1).xlsx)
 # Personal template
